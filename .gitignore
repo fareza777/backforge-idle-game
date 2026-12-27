@@ -15,3 +15,7 @@ coverage/
 Thumbs.db
 vibe_images/
 qa/
+
+.env.production
+.env.local
+android/keystore/
